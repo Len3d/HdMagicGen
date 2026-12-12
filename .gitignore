@@ -1,0 +1,18 @@
+# Build output
+build/
+out/
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+*.s
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
