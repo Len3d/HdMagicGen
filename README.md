@@ -1,4 +1,4 @@
-# Time to show off some genuinely useless tricks: [High-Performance Optimization] Halton Sequence Digit Expansion - From Loop Division to Magic-Number Branchless Implementation (Full Post-Mortem + Ready-to-Compile Source)
+# Fast Generation of Fixed-Dimension Halton Sequence using Magic Numbers
 
 > Tags: #Cpp #PerformanceOptimization #MagicNumberDivision #HackersDelight #HaltonSequence #QuasiMonteCarlo
 
